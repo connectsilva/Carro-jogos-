@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0b1530" />
+  <meta name="description" content="Street Racing Brasil - protótipo jogável offline." />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <title>Street Racing Brasil – Open World</title>
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+    <header class="topbar"><div class="brand">STREET RACING <b>BRASIL</b></div><div class="status"><span id="online">● OFFLINE READY</span><span id="money">R$ 2.500</span></div></header>
+    <section id="start" class="panel">
+      <div class="eyebrow">BRASÍLIA • DISTRITO FEDERAL</div>
+      <h1>STREET RACING<br><em>BRASIL</em></h1>
+      <p>Seu primeiro carro. A cidade inteira pela frente.</p>
+      <div class="specs"><span>01 <small>VEÍCULO</small></span><span>03 <small>CÂMERAS</small></span><span>01 <small>CORRIDA</small></span></div>
+      <button id="startBtn" class="primary">ENTRAR NO MUNDO <span>↗</span></button>
+      <small class="hint">WASD / SETAS para dirigir · C para câmera · ESPAÇO para freio de mão</small>
+    </section>
+    <div id="hud" class="hud hidden">
+      <div class="speed"><strong id="speed">000</strong><span>KM/H</span></div>
+      <div class="raceinfo"><b id="raceTitle">EXPLORAÇÃO LIVRE</b><small id="raceSub">Eixo Monumental • Brasília</small></div>
+      <button id="cameraBtn" class="hudbtn">CÂMERA <b id="cameraName">CHASE</b></button>
+      <button id="raceBtn" class="hudbtn racebtn">INICIAR CORRIDA</button>
+    </div>
+    <div id="raceBanner" class="race-banner hidden"></div>
+    <div class="controls hidden" id="controls">
+      <div class="steer"><button data-key="ArrowLeft">◀</button><button data-key="ArrowRight">▶</button></div>
+      <div class="pedals"><button data-key="Space" class="brake">FREIO</button><button data-key="ArrowUp" class="gas">ACELERAR</button></div>
+    </div>
+    <div id="toast" class="toast"></div>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
